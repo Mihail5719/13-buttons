@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8"> <!-- Кодировка: кириллица без кракозябр -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- адаптивность -->
+    <title>5 кнопок и счётчик нажатий</title> <!-- вкладка браузера -->
+    <link rel="stylesheet" href="style.css"> <!-- подключение стилей -->
+</head>
+
+<body>
+    <!-- Белая карточка по центру (центрирование задано в CSS) -->
+    <main class="container">
+        <h1>🔘 Счётчик нажатий</h1>
+        <p class="subtitle">ДЗ «Продвинутый DOM и Events»: пять кнопок и общий счётчик</p>
+
+        <!-- Контейнер с пятью кнопками: все клики будет ловить ОДИН
+             делегированный обработчик, повешенный именно на этот div -->
+        <div class="buttons" id="buttons">
+            <button class="click-btn" type="button">Нажми меня</button>
+            <button class="click-btn" type="button">Нажми меня</button>
+            <button class="click-btn" type="button">Нажми меня</button>
+            <button class="click-btn" type="button">Нажми меня</button>
+            <button class="click-btn" type="button">Нажми меня</button>
+        </div>
+
+        <!-- Подпись и div с числом нажатий (по умолчанию 0) -->
+        <p class="counter-label">Всего нажатий:</p>
+        <div class="counter" id="counter">0</div>
+    </main>
+
+    <!-- Скрипт в конце body: DOM уже построен к моменту выполнения,
+         поэтому обёртка DOMContentLoaded не нужна -->
+    <script src="app.js"></script>
+</body>
+
+</html>
